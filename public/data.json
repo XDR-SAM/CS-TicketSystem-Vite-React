@@ -1,0 +1,92 @@
+[
+  {
+    "id": 2001,
+    "title": "Login Error - Incorrect Credentials",
+    "description": "Customer reports that they are unable to log in even after resetting their password twice.",
+    "customer": "Arif Khan",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "2025-01-05"
+  },
+  {
+    "id": 2002,
+    "title": "Payment Gateway Timeout",
+    "description": "Payment is not processing, and the page shows a timeout error during checkout.",
+    "customer": "Nusrat Jahan",
+    "priority": "MEDIUM",
+    "status": "In-Progress",
+    "createdAt": "2025-01-06"
+  },
+  {
+    "id": 2003,
+    "title": "Invoice Not Generated",
+    "description": "Customer is unable to download the February invoice from their account.",
+    "customer": "Tanvir Hasan",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "2025-01-08"
+  },
+  {
+    "id": 2004,
+    "title": "Mobile App Freezing",
+    "description": "The app becomes unresponsive when navigating to the profile section.",
+    "customer": "Mehzabin Rahman",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "2025-01-09"
+  },
+  {
+    "id": 2005,
+    "title": "Incorrect Shipping Address",
+    "description": "Order confirmation shows the wrong shipping city despite updating the address.",
+    "customer": "Shahriar Alam",
+    "priority": "LOW",
+    "status": "In-Progress",
+    "createdAt": "2025-01-10"
+  },
+  {
+    "id": 2006,
+    "title": "Refund Delay",
+    "description": "Customer has been waiting for a refund for more than two weeks.",
+    "customer": "Farhana Akter",
+    "priority": "MEDIUM",
+    "status": "In-Progress",
+    "createdAt": "2025-01-12"
+  },
+  {
+    "id": 2007,
+    "title": "Two-Factor Code Not Received",
+    "description": "Customer complains that they are not receiving OTP codes on their registered phone.",
+    "customer": "Samiul Karim",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "2025-01-13"
+  },
+  {
+    "id": 2008,
+    "title": "Auto-Renewal Toggle Disabled",
+    "description": "Customer cannot enable subscription auto-renewal from settings.",
+    "customer": "Rafia Sultana",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "2025-01-15"
+  },
+  {
+    "id": 2009,
+    "title": "Profile Picture Upload Failed",
+    "description": "Customer tries to upload a new profile picture but receives an error message.",
+    "customer": "Mahmudul Hasan",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "2025-01-16"
+  },
+  {
+    "id": 2010,
+    "title": "Order Confirmation Email Missing",
+    "description": "Customer did not receive an order confirmation email despite successful payment.",
+    "customer": "Jannatul Ferdous",
+    "priority": "MEDIUM",
+    "status": "In-Progress",
+    "createdAt": "2025-01-18"
+  }
+]
