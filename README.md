@@ -34,7 +34,7 @@ A modern, responsive customer support ticket management system built with React 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/XDR-SAM/CS-TicketSystem-Vite-React.git
    cd a7-csticketsystem-sami
    ```
 
